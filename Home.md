@@ -1,2 +1,2 @@
-Welcome to the periquito de plata proyect!
+Welcome to the periquito de plata wiki!
 
